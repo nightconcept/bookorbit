@@ -1,4 +1,25 @@
 {
+  "titleSorting": {
+    "bookLabel": "Sortiertitel",
+    "seriesLabel": "Sortiername",
+    "editSeries": "Sortiername bearbeiten",
+    "reset": "Auf automatisch zurücksetzen",
+    "generatedWithLanguage": "Automatisch erzeugt · {language}",
+    "source": {
+      "auto": "Automatisch erzeugt",
+      "embedded": "Importiert",
+      "manual": "Manuell festgelegt"
+    },
+    "seriesSaved": "Sortiername gespeichert",
+    "seriesSaveFailed": "Der Sortiername konnte nicht gespeichert werden",
+    "bulk": {
+      "action": "Sortiertitel zurücksetzen",
+      "confirmSelected": "{count, plural, one {Den manuellen Sortiertitel des ausgewählten Buchs auf automatisch zurücksetzen.} other {Die manuellen Sortiertitel der # ausgewählten Bücher auf automatisch zurücksetzen.}}",
+      "confirmMatching": "{count, plural, one {Den manuellen Sortiertitel des passenden Buchs auf automatisch zurücksetzen.} other {Die manuellen Sortiertitel aller # Bücher, die zu dieser Auswahl passen, auf automatisch zurücksetzen.}}",
+      "completed": "{reset} zurückgesetzt, {unchanged} unverändert, {failed} fehlgeschlagen",
+      "failed": "Die Sortiertitel konnten nicht zurückgesetzt werden"
+    }
+  },
   "common": {
     "resetSortAria": "Sortierung auf Standard zurücksetzen",
     "save": "Speichern",
@@ -140,6 +161,22 @@
       "rating": "Mindestbewertung",
       "anyRating": "Beliebige Bewertung",
       "atLeast": "{rating}+",
+      "siteRatingCutoff": "{source} {rating}+",
+      "ratingMatch": {
+        "label": "Bewertungen abgleichen",
+        "available": {
+          "label": "Vorhandene Bewertungen prüfen",
+          "hint": "Jedes Minimum gilt nur für Titel mit einer Bewertung von dieser Quelle. Titel ohne Bewertung werden ausgeblendet, solange ein Minimum festgelegt ist."
+        },
+        "all": {
+          "label": "Alle gewählten Bewertungen verlangen",
+          "hint": "Ein Titel braucht eine ausreichende Bewertung von jeder Quelle, für die ein Minimum gilt."
+        },
+        "any": {
+          "label": "Eine ausreichende Bewertung genügt",
+          "hint": "Eine ausreichende Bewertung von einer Quelle mit Minimum reicht aus."
+        }
+      },
       "skipSequels": "Spätere Bände einer Reihe überspringen",
       "intro": "Vorschläge stammen von {sources} und beruhen auf den Büchern, die Sie auswählen.",
       "filteredOut": "Bisher passt nichts Geladenes zu diesen Filtern.",
@@ -691,6 +728,26 @@
       },
       "behavior": {
         "title": "Bibliotheksverhalten",
+        "bookCardPrimaryAction": {
+          "label": "Aktion beim Überfahren der Buchkarte",
+          "hint": "Die Vorschau öffnet ein Buch, ohne den Lesefortschritt zu speichern."
+        },
+        "titleOrder": {
+          "title": "Titelreihenfolge",
+          "hint": "Legen Sie fest, wie Bücher und Reihen eingeordnet werden. Beide Optionen sortieren Zahlen natürlich.",
+          "library": {
+            "label": "Bibliotheksreihenfolge",
+            "hint": "Sortiertitel und Sortiername verwenden, etwa „Hobbit, Der“."
+          },
+          "original": {
+            "label": "Originaltitel-Reihenfolge",
+            "hint": "Angezeigte Titel und Reihennamen verwenden, etwa „Der Hobbit“."
+          },
+          "saved": "Titelreihenfolge gespeichert",
+          "saveFailed": "Die Titelreihenfolge konnte nicht gespeichert werden",
+          "loadFailed": "Die Titelreihenfolge konnte nicht geladen werden",
+          "retry": "Erneut versuchen"
+        },
         "highlightPeek": {
           "label": "Markierungen im Vorschau-Modus öffnen",
           "hint": "Beim Springen zu einer Markierung bleibt Ihr Lesefortschritt und Lesestatus unverändert"
@@ -6790,6 +6847,7 @@
       "BookBulkMoveLibrary": "Bücher in eine andere Bibliothek verschieben",
       "BookBulkReadAloud": "Mitlese-EPUBs für ausgewählte Bücher einreihen",
       "BookBulkStoryGuide": "Story-Guides für ausgewählte Bücher einreihen",
+      "BookBulkResetSortTitle": "Sortiertitel von Büchern zurückgesetzt",
       "BookMerge": "Bücher zusammenführen",
       "BookLink": "Bücher verknüpfen",
       "BookUnlink": "Buchverknüpfung aufheben",
@@ -17029,7 +17087,7 @@
       "readOf": "{n, selectordinal, other {#}} von {count} Lesedurchgängen",
       "finished": "Beendet",
       "started": "Begonnen",
-      "took": "Dauer",
+      "took": "Dauerte",
       "timeRead": "Lesezeit",
       "timeReadValue": "{time} in {count, plural, one {# Sitzung} other {# Sitzungen}}",
       "where": "Wo",
@@ -19822,7 +19880,8 @@
         "author-refresh-metadata": "Autoren-Metadaten werden aktualisiert",
         "book-move": "Bücher werden verschoben",
         "book-read-aloud": "Mitlese-EPUBs werden eingereiht",
-        "book-story-guide": "Story-Guides werden eingereiht"
+        "book-story-guide": "Story-Guides werden eingereiht",
+        "book-reset-sort-title": "Sortiertitel werden zurückgesetzt"
       },
       "count": "{processed} / {total}",
       "waiting": "Wartet auf Start",

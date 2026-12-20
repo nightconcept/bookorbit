@@ -1,4 +1,25 @@
 {
+  "titleSorting": {
+    "bookLabel": "Rendezési cím",
+    "seriesLabel": "Rendezési név",
+    "editSeries": "Rendezési név szerkesztése",
+    "reset": "Visszaállítás automatikusra",
+    "generatedWithLanguage": "Automatikusan létrehozva · {language}",
+    "source": {
+      "auto": "Automatikusan létrehozva",
+      "embedded": "Importálva",
+      "manual": "Kézi felülírás"
+    },
+    "seriesSaved": "Rendezési név elmentve",
+    "seriesSaveFailed": "A rendezési név mentése sikertelen volt",
+    "bulk": {
+      "action": "Rendezési címek visszaállítása",
+      "confirmSelected": "{count, plural, one {A kiválasztott könyv kézzel megadott rendezési címének visszaállítása automatikusra.} other {A kiválasztott # könyv kézzel megadott rendezési címeinek visszaállítása automatikusra.}}",
+      "confirmMatching": "{count, plural, one {Az egyező könyv kézzel megadott rendezési címének visszaállítása automatikusra.} other {A kijelölésnek megfelelő # könyv kézzel megadott rendezési címeinek visszaállítása automatikusra.}}",
+      "completed": "{reset} visszaállítva, {unchanged} változatlan, {failed} sikertelen",
+      "failed": "A rendezési címek visszaállítása sikertelen volt"
+    }
+  },
   "common": {
     "resetSortAria": "Alapértelmezett rendezés",
     "save": "Mentés",
@@ -140,6 +161,22 @@
       "rating": "Minimális értékelés",
       "anyRating": "Bármilyen értékelés",
       "atLeast": "{rating}+",
+      "siteRatingCutoff": "{source} {rating}+",
+      "ratingMatch": {
+        "label": "Értékelések párosítása",
+        "available": {
+          "label": "Elérhető értékelések ellenőrzése",
+          "hint": "Minden egyes minimum csak azokra a címekre vonatkozik, amelyek rendelkeznek értékeléssel az adott oldalról. Minimum beállítása esetén az értékelés nélküli címek rejtve maradnak."
+        },
+        "all": {
+          "label": "Minden kiválasztott értékelés megkövetelése",
+          "hint": "Egy címnek minden olyan oldalról megfelelő értékeléssel kell rendelkeznie, amelyhez minimum van beállítva."
+        },
+        "any": {
+          "label": "Bármelyik megfelelő értékelés elfogadása",
+          "hint": "Elegendő egyetlen megfelelő értékelés egy olyan oldalról, amelyhez minimum van beállítva."
+        }
+      },
       "skipSequels": "Sorozat későbbi köteteinek kihagyása",
       "intro": "Javaslatok ez alapján: {sources}, az általad kiválasztott könyvek keresésével.",
       "filteredOut": "Az eddig betöltött találatok közül egyik sem felel meg ezeknek a szűrőknek.",
@@ -690,6 +727,26 @@
       },
       "behavior": {
         "title": "Könyvtár viselkedése",
+        "bookCardPrimaryAction": {
+          "label": "Könyvkártya rámutatási művelet",
+          "hint": "A betekintés az olvasási előrehaladás mentése nélkül nyitja meg a könyvet."
+        },
+        "titleOrder": {
+          "title": "Címek sorrendje",
+          "hint": "Válaszd ki, hogyan legyenek besorolva a könyvek és a sorozatok. Mindkét lehetőség természetes módon rendezi a számokat.",
+          "library": {
+            "label": "Könyvtári sorrend",
+            "hint": "A rendezési címet és a rendezési nevet használja, például: Hobbit, A."
+          },
+          "original": {
+            "label": "Eredeti cím szerinti sorrend",
+            "hint": "A megjelenített címeket és sorozatneveket használja, például: A Hobbit."
+          },
+          "saved": "Címek sorrendje elmentve",
+          "saveFailed": "A címek sorrendjének mentése sikertelen volt",
+          "loadFailed": "A címek sorrendjének betöltése sikertelen volt",
+          "retry": "Újra"
+        },
         "highlightPeek": {
           "label": "Kiemelések megnyitása Betekintés módban",
           "hint": "Egy kiemelésre ugráskor az olvasási haladás és az olvasottsági állapot változatlan marad"
@@ -6787,6 +6844,7 @@
       "BookBulkMoveLibrary": "Könyvek áthelyezése egy másik könyvtárba",
       "BookBulkReadAloud": "Kiválasztott könyvek felolvasásának ütemezése",
       "BookBulkStoryGuide": "Kiválasztott könyvek történetkalauzainak ütemezése",
+      "BookBulkResetSortTitle": "Könyvek rendezési címeinek visszaállítása",
       "BookMerge": "Könyvek egyesítése",
       "BookLink": "Könyvek párosítása",
       "BookUnlink": "Könyv leválasztása",
@@ -12079,6 +12137,7 @@
       "fulfilSearchBooks": "Keresés a könyvtáradban cím vagy szerző alapján",
       "fulfilSearchDock": "Keresés a Könyvtárdokkban fájlnév alapján",
       "fulfilSearching": "Keresés...",
+      "fulfilSearchFailed": "A keresési találatok betöltése sikertelen volt.",
       "fulfilNoResults": "Nincs egyező találat. Próbálkozz másik kereséssel.",
       "errors": {
         "notFound": "Ez a kérés már nem létezik.",
@@ -19819,7 +19878,8 @@
         "author-refresh-metadata": "Szerzői metaadatok frissítése",
         "book-move": "Könyvek áthelyezése",
         "book-read-aloud": "Felolvasások ütemezése",
-        "book-story-guide": "Történetkalauzok ütemezése"
+        "book-story-guide": "Történetkalauzok ütemezése",
+        "book-reset-sort-title": "Rendezési címek visszaállítása"
       },
       "count": "{processed} / {total}",
       "waiting": "Indításra vár",
