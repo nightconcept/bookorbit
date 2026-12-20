@@ -30,6 +30,8 @@ RUN pnpm --config.verify-deps-before-run=false --filter client run build-only
 # Stage 2: Build server + create deploy bundle
 FROM base AS server-builder
 WORKDIR /app
+# The monorepo server build needs more heap than node's ~2 GB default on small hosts.
+ENV NODE_OPTIONS=--max-old-space-size=6144
 
 COPY package.json pnpm-workspace.yaml pnpm-lock.yaml ./
 COPY patches/ ./patches/
